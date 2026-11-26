@@ -65,3 +65,6 @@ São ilusões da mente, pelo que eu entendi.
 - Encontros com ação: leve a mulher pra fazer algo. 
 - Timidez é conflito interno, não separe "razão e emoção", aceite seu desejo sexual. 
 - Abrace sua sexualidade e viva como homem, ao inves de intelectualizar atração. 
+
+------------
+

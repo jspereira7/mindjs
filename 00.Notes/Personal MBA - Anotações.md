@@ -1,6 +1,5 @@
 ---
 tags:
-  - charlie_munger
   - modelos_mentais
   - josh_kaufman
 ---
