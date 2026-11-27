@@ -59,10 +59,24 @@
             "id": "8038fda4b6725e2a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00.Notes/Livro Building value.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Livro Building value"
             }
           }
         ],
@@ -246,6 +260,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "00.Notes/Livro Building value.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -296,11 +311,13 @@
       "obsidian-git:Open Git source control": false,
       "publish:Publish changes...": false,
       "random-note:Open random note": false,
-      "obsidian-custom-frames:Open Notion": false
+      "obsidian-custom-frames:Open Notion": false,
+      "periodic-notes:Open today": false
     }
   },
   "active": "8038fda4b6725e2a",
   "lastOpenFiles": [
+    "00.Notes/Livro Building value.md",
     "+MOCs/Home.md",
     "00.Notes/The book of Pook — Ouro.md",
     "00.Notes/Personal MBA - Anotações.md",
@@ -335,7 +352,6 @@
     "01.Assets/Anexos/Pasted image 20261024223533.png",
     "01.Assets/Anexos/Pasted image 20261024223137.png",
     "00.Notes/Conciencia.md",
-    "00.Notes/Depth Typology — Book.md",
     "Funções egossintonicas",
     "01.Assets/The Manual.canvas",
     "01.Assets/Anexos/Pasted image 20261014200652.png",
