@@ -32,19 +32,41 @@
             }
           },
           {
-            "id": "d6f6916b7e183107",
+            "id": "3ed91d74ddb3337a",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.15.1"
+                "file": "+MOCs/Home.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "icon": "lucide-file",
+              "title": "Home"
+            }
+          },
+          {
+            "id": "8038fda4b6725e2a",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -112,7 +134,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -223,7 +246,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00.Notes/The book of Pook — Ouro.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -277,13 +299,13 @@
       "obsidian-custom-frames:Open Notion": false
     }
   },
-  "active": "d6f6916b7e183107",
+  "active": "8038fda4b6725e2a",
   "lastOpenFiles": [
-    "00.Notes/Personal MBA - Anotações.md",
+    "+MOCs/Home.md",
     "00.Notes/The book of Pook — Ouro.md",
+    "00.Notes/Personal MBA - Anotações.md",
     "01.Assets/Anexos/Pasted image 20261110151854.png",
     "+MOCs/MOC - Relacionamentos e Masculinidade.md",
-    "+MOCs/Home.md",
     "00.Notes/Anotações Sensacao Extrovertida - Lenore Thomson..md",
     "+MOCs/MOC - Livros e Cursos.md",
     "00.Notes/Josh Kaufman Anotações de livros.md",

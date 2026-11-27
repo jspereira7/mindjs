@@ -1,3 +1,7 @@
+---
+tags:
+  - mulheres
+---
 ## Lição 1 
 
 > A causa da sua hesitação não é a insegurança, a verdadeira causa é que você não conseguiu o que queria, essa é a causa da sua hesitação
@@ -71,4 +75,5 @@ São ilusões da mente, pelo que eu entendi.
 ## Lição 8 — As mulheres só respondem aos sexuais 
 
 - Elas não respondem ao seu intelectualismo, elas respondem a sexualidade. 
-- 
+
+------------
