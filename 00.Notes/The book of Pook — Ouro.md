@@ -68,3 +68,7 @@ São ilusões da mente, pelo que eu entendi.
 
 ------------
 
+## Lição 8 — As mulheres só respondem aos sexuais 
+
+- Elas não respondem ao seu intelectualismo, elas respondem a sexualidade. 
+- 

@@ -32,30 +32,19 @@
             }
           },
           {
-            "id": "64d089291f2d29b2",
+            "id": "d6f6916b7e183107",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "release-notes",
               "state": {
-                "file": "00.Notes/Personal MBA - Anotações.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
+                "currentVersion": "1.15.1"
               },
-              "icon": "lucide-file",
-              "title": "Personal MBA - Anotações"
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -234,7 +223,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00.Notes/How to speak to an ISTP.md",
+                "file": "00.Notes/The book of Pook — Ouro.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -267,8 +256,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -286,11 +274,10 @@
       "obsidian-git:Open Git source control": false,
       "publish:Publish changes...": false,
       "random-note:Open random note": false,
-      "obsidian-custom-frames:Open Notion": false,
-      "periodic-notes:Open today": false
+      "obsidian-custom-frames:Open Notion": false
     }
   },
-  "active": "5f94b89392605d59",
+  "active": "d6f6916b7e183107",
   "lastOpenFiles": [
     "00.Notes/Personal MBA - Anotações.md",
     "00.Notes/The book of Pook — Ouro.md",
