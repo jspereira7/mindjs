@@ -8,54 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "5f94b89392605d59",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.Notes/The book of Pook — Ouro.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "The book of Pook — Ouro"
-            }
-          },
-          {
-            "id": "3ed91d74ddb3337a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+MOCs/Home.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Home"
-            }
-          },
-          {
             "id": "8038fda4b6725e2a",
             "type": "leaf",
             "state": {
@@ -85,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00.Notes/Coisas que eu tenho que sempre ter em mente.md",
+                "file": "00.Notes/O unico conselho que você precisa saber sobre mulheres.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -100,11 +52,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Coisas que eu tenho que sempre ter em mente"
+              "title": "O unico conselho que você precisa saber sobre mulheres"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -284,7 +236,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00.Notes/Coisas que eu tenho que sempre ter em mente.md",
+                "file": "00.Notes/O unico conselho que você precisa saber sobre mulheres.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -317,7 +269,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -340,10 +293,12 @@
   },
   "active": "94825fb9f9268da2",
   "lastOpenFiles": [
+    "+Daily Notes/2026-11-28 Saturday.md",
+    "00.Notes/O unico conselho que você precisa saber sobre mulheres.md",
     "00.Notes/Coisas que eu tenho que sempre ter em mente.md",
     "00.Notes/Livro Building value.md",
-    "00.Notes/The book of Pook — Ouro.md",
     "+MOCs/Home.md",
+    "00.Notes/The book of Pook — Ouro.md",
     "00.Notes/Personal MBA - Anotações.md",
     "01.Assets/Anexos/Pasted image 20261110151854.png",
     "+MOCs/MOC - Relacionamentos e Masculinidade.md",
@@ -368,8 +323,6 @@
     "00.Notes/AV Typing.md",
     "00.Notes/Conselhos práticos ISTP.md",
     "00.Notes/Estrategias para memoria de trabalho pequena.md",
-    "00.Notes/Masculinidade x Feminilidade.md",
-    "00.Notes/Arquetipos John Beebe.md",
     "01.Assets/Anexos/Pasted image 20261024235848.png",
     "01.Assets/Anexos/Pasted image 20261024224127.png",
     "01.Assets/Anexos/Pasted image 20261024223840.png",
