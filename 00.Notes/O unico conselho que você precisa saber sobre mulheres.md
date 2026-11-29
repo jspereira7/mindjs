@@ -1,3 +1,7 @@
+---
+tags:
+  - mulheres
+---
 
 Existe uma regra espesifica que precisa ser seguida se você quer manter as mulheres atraidas por você
 
