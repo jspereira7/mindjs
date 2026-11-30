@@ -59,10 +59,24 @@
             "id": "2f1cb45f63fb08ff",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00.Notes/Insights TDHA.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Insights TDHA"
             }
           }
         ],
@@ -304,10 +318,11 @@
   },
   "active": "2f1cb45f63fb08ff",
   "lastOpenFiles": [
+    "00.Notes/Insights TDHA.md",
+    "00.Notes/Verificação do meu tipo psicologico.md",
     "00.Notes/Finanças pessoas & dating.md",
     "00.Notes/Artigos blog wall streat playboys.md",
     "00.Notes/Tipos de inteligencia.md",
-    "00.Notes/Verificação do meu tipo psicologico.md",
     "00.Notes/Faça o contrario.md",
     "01.Assets/Anexos/Pasted image 20261129012711.png",
     "01.Assets/Anexos/Pasted image 20261129012031.png",
@@ -335,7 +350,6 @@
     "+MOCs/MOC - Tipos e Autoconhecimento.md",
     "+MOCs/MOC - Tipologia Junguiana.md",
     "+MOCs",
-    "00.Notes/Thinking Tools.md",
     "01.Assets/Anexos/Pasted image 20261024235848.png",
     "01.Assets/Anexos/Pasted image 20261024224127.png",
     "01.Assets/Anexos/Pasted image 20261024223840.png",
