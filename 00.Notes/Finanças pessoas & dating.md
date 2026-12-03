@@ -1,3 +1,8 @@
+---
+tags:
+  - Finance
+  - relacionamentos
+---
 # Quatro formas de atrair garotas: 1) aparência, 2) habilidades sociais
 
 **Quatro formas de atrair garotas:** 1) aparência, 2) habilidades sociais – “game”, 3) status relativo e 4) dinheiro. Isso resume bem a questão. Em vez de discutirmos qual é “mais importante”, vamos focar no dinheiro neste post. Você deve sempre trabalhar para maximizar todas as suas quatro categorias. No entanto, partimos do princípio de que você está na *mediana* nas outras três categorias (sem vantagem competitiva quando se trata de status, aparência ou game. Simplesmente a mediana).

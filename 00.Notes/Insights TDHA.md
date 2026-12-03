@@ -11,7 +11,6 @@ Você não irá lembrar depois, descarregue tudo
 - Notas 
 
 ---------------------------
-
 ## 2) Não confie em lembrete mental, use alarmes nomeados
 
 Configure alarmes que te digam o que fazer, não que somente apitem
@@ -35,7 +34,6 @@ Você precisa fazer projetos junto com outras pessoas, ou trabalhar com alguem v
 - Trabalhe em call com alguem ou tenha um parceiro pra prestar contas
 
 ----------
-
 ## 5) Aumente ou diminua a fricção para habitos 
 
 Para hábitos bons diminua a fricção
