@@ -51,5 +51,12 @@ Parte do nosso desenvolvimento, se trata em equilibrar nosso mundo exterior e in
 
 Os tipos introvertidos, são introvertidos porque usam sua função introvertida a maior parte do tempo. 
 
-Acho que entendi, introvertido é voltado para sí mesmo, ou seja, meio que dentro da propria mente, nos proprios pensamentos etc... 
+Introversão = voltado para sí mesmo
+
+Os introvertidos não podem ser deduzidos tão facilmente apartir do seu comportamento exterior. 
+
+Introvertidos não toleram tantos estimulos externos quanto extrovertidos
+- Isso lhes dá uma incrivel capacidade de se concentrar em uma unica coisa por muito tempo.
+
+-------------
 
