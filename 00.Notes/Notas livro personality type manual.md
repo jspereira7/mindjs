@@ -76,9 +76,38 @@ Pessoas com preferencia pelo lado direito (P):
 
 As funções em sua forma extrovertida e introvertida é ativada em lados diferentes do cerebro. 
 
+Embora nossa atitude secundaria seja acessivel a nós, precisamos usa-la deliberadamente
+
 -----------
 
 ## O que acontece com as funções menos desenvolvidas 
 
-- Embora nossa atitude secundaria seja acessivel a nós, precisamos usa-la deliberadamente
+- O desequilibrio entre as funções é normal no processo do desenvolvimento psicologico
+- Quando ignoramos a função oposta a nossa função mais forte, ela irá sabotar nossos objetivos
+- Quanto mais nos identificarmos com nossa função dominante, mais a sua função oposta irá ir para longe, até que se distancie completamente de nós. 
+- Nossa função dominante é facil de usar, mas resistimos a situações em que não possamos confiar nela
+
+- Fazer uma virada brusca de 180 graus, tentando desenvolver a função inferior, não irá funcionar. 
+- Use sua função secundaria e a inferior irá crescer de tabela. 
+
+## Como a função secundaria nos ajuda a crescer 
+
+- Nossa função secundaria, nos fornece atitudes que são uteis para nossa vida
+- Existem 4 atitudes e todos precisamos das 4 no dia a dia. (introversão, extroversão, percepção e julgamento)
+- Extroversão = adaptação aos outros 
+- Introversão = responsabilidade pessoal 
+- Percepção = sabedoria da experiencia direta
+- Julgamento = compreensão racional 
+
+Uma relação adequada com a realidade necessita de todos os 4. 
+
+Nossa função dominante fornece apenas duas das 4 atitudes de que precisamos. 
+
+As outras duas são da nossa segunda função. 
+
+### Você precisa escolher deliberadamente usar sua função secundaria 
+
+- A função secundária não é natural como a primária, vc precisa deliberadamente escolher usá-la
+- Usar essa função exige esforço, mas esse esforço traz recompensas. 
+- Acho que agora caiu a ficha, é como o robert greene fala nos livros, mude suas circunstancias mudando de atitude. a atitude é a maneira de enchergar a vida
 - 
