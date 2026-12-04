@@ -110,4 +110,9 @@ As outras duas são da nossa segunda função.
 - A função secundária não é natural como a primária, vc precisa deliberadamente escolher usá-la
 - Usar essa função exige esforço, mas esse esforço traz recompensas. 
 - Acho que agora caiu a ficha, é como o robert greene fala nos livros, mude suas circunstancias mudando de atitude. a atitude é a maneira de enchergar a vida
+
+----------
+
+## Insights Pensamento Introvertido 
+- Desenhe o diagrama do resultado final e just do it. 
 - 
