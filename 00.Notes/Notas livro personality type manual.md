@@ -60,3 +60,25 @@ Introvertidos não toleram tantos estimulos externos quanto extrovertidos
 
 -------------
 
+## Tambem são tipos de cerebros 
+
+- Cada função cognitiva opera em um lado do cerebro
+
+Pessoas com preferencia pelo lado esquerdo, geralmente são (J): 
+- orientados a ideias
+- gerais e abstratos
+- usão palavras e numeros
+
+Pessoas com preferencia pelo lado direito (P): 
+- concreto e espesifico
+- event oriented 
+- padrões e pics
+
+As funções em sua forma extrovertida e introvertida é ativada em lados diferentes do cerebro. 
+
+-----------
+
+## O que acontece com as funções menos desenvolvidas 
+
+- Embora nossa atitude secundaria seja acessivel a nós, precisamos usa-la deliberadamente
+- 
