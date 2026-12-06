@@ -115,4 +115,12 @@ As outras duas são da nossa segunda função.
 
 ## Insights Pensamento Introvertido 
 - Desenhe o diagrama do resultado final e just do it. 
-- 
+
+------------
+
+### Insights para aprendizagem acelerada
+
+Você aprende fazendo e vendo, cinestésico e visual. 
+
+Nada de textão, o negócio é exemplo real, passo a passo e diagrama.
+
