@@ -143,3 +143,10 @@ Ti + Ne
 - Para a mente introvertida (como o ISTP e o INTP), a realidade não é algo "pronto e acabado" que você apenas aceita. A realidade é uma "massa de modelar" que está sempre em potencial, esperando para ser moldada.
 - É extremamente necessarios para os ITPS, desenvolverem sua segunda função. 
 
+> Tendo o pensamento introvertido dominante, você só precisa ter o objetivo final, ou o porque
+
+
+
+
+----------------
+
