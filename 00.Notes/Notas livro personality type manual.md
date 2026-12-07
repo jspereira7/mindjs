@@ -124,3 +124,22 @@ Você aprende fazendo e vendo, cinestésico e visual.
 
 Nada de textão, o negócio é exemplo real, passo a passo e diagrama.
 
+------------
+
+## Tipos ISTP & INTP 
+
+- O pensamento introvertido não pensa antes de agir, isso é coisa de Te, ele apenas tem o objetivo em mente, e vai ajustando as coisas até dar certo 
+- Ele vai reagindo aos obstáculos até atingir o objetivo
+- Para o pensamento introvertido, não queremos um manual de instruções passo a passo, queremos o diagrama final de como tudo irá ficar, para que partamos logo pra ação. 
+- O pensamento introvertido não parece muito intelectual, parece muito mais um instinto, mas ele é racional sim. 
+
+Ti + Ne
+- Sua natureza cognitiva se torna mais evidente
+
+#### Compreendendo o pensamento introvertido 
+
+- ESTP & ISTP's possuem uma destreza fisica, e uma capacidade de improvar 
+- Comportavelmente os ISTP's são bem diferentes dos INTP's, a semelhança entre eles é trivial. 
+- Para a mente introvertida (como o ISTP e o INTP), a realidade não é algo "pronto e acabado" que você apenas aceita. A realidade é uma "massa de modelar" que está sempre em potencial, esperando para ser moldada.
+- É extremamente necessarios para os ITPS, desenvolverem sua segunda função. 
+
