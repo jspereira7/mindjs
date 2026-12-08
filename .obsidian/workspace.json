@@ -78,9 +78,19 @@
               "icon": "lucide-file",
               "title": "Curso Giovanni Dotti"
             }
+          },
+          {
+            "id": "4df4a4ece1c45496",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -315,16 +325,16 @@
       "obsidian-custom-frames:Open Notion": false
     }
   },
-  "active": "ef9da02e64385c55",
+  "active": "4df4a4ece1c45496",
   "lastOpenFiles": [
-    "00.Notes/Curso Giovanni Dotti.md",
     "00.Notes/Notas livro personality type manual.md",
+    "00.Notes/Insights TDHA.md",
+    "00.Notes/Curso Giovanni Dotti.md",
     "01.Assets/Anexos/Pasted image 20261204171317.png",
     "01.Assets/Anexos/Pasted image 20261204171058.png",
     "01.Assets/Anexos/Pasted image 20261204170857.png",
     "+Daily Notes/2026-12-04 Friday.md",
     "00.Notes/Untitled 1.md",
-    "00.Notes/Insights TDHA.md",
     "00.Notes/Finanças pessoas & dating.md",
     "00.Notes/Verificação do meu tipo psicologico.md",
     "00.Notes/Artigos blog wall streat playboys.md",
