@@ -145,8 +145,28 @@ Ti + Ne
 
 > Tendo o pensamento introvertido dominante, você só precisa ter o objetivo final, ou o porque
 
-
-
-
 ----------------
 
+#### INTP x ISTP 
+
+- Os pontos em comum entre eles é bem sutil, e não pode ser visto superficialmente
+- ISTP's tendem a ser artesãos ao inves de arquitétos. 
+- Os ISTPS são completamente conectados ao seu presente atual
+- Os intps são motivados pela intuição a reconhecer possibilidades sistemicas
+- Esses tipos não foram feitos para o sistema tradicional de ensino, que é voltado para o julgamento extrovertido
+- ISTPS prosperam em ambientes como oficinas, academias etc... onde essas atividades práticas podem colocar o Ti em ação
+
+-------------------
+
+#### Esses tipos precisam desenvolver a percepção extrovertida 
+
+- Eles precisam se enchergar de forma mais objetiva, como os outros os percebem, porque não percebem o efeito que causam nos outros
+- Quanto mais indisponiveis emocionalmente eles se tornam, mais carentes de validação eles se sentem
+- Devido sua função inferior, eles analisam cada reação das pessoas a eles mesmos
+- O ITP tenta fingir que não liga para o que os outros pensam (porque ele acha que é mais seguro e lógico não depender de ninguém). Mas, na verdade, ele se torna **hipersensível** a ser desrespeitado. Aquele seu pensamento "as pessoas são maquiavélicas", quando levado ao extremo, faz você ver desrespeito e ameaça em coisas que podem ser só bobeira ou acidente.
+
+--------------
+
+### O desenvolvimento da função secundaria
+
+- 
