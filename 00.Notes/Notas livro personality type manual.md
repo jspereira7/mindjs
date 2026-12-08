@@ -169,4 +169,10 @@ Ti + Ne
 
 ### O desenvolvimento da função secundaria
 
+- É quando eles percebem que suas ações influenciam o mundo externo. 
+
+---------
+
+### ISTP Ti/Se
+
 - 
