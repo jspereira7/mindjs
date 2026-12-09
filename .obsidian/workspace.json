@@ -54,9 +54,33 @@
               "icon": "lucide-file",
               "title": "Notas livro personality type manual"
             }
+          },
+          {
+            "id": "bcc61673d740a5af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.Notes/Insights illimitable men.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Insights illimitable men"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -288,13 +312,15 @@
       "obsidian-git:Open Git source control": false,
       "publish:Publish changes...": false,
       "random-note:Open random note": false,
-      "obsidian-custom-frames:Open Notion": false
+      "obsidian-custom-frames:Open Notion": false,
+      "periodic-notes:Open today": false
     }
   },
-  "active": "ef9da02e64385c55",
+  "active": "bcc61673d740a5af",
   "lastOpenFiles": [
-    "00.Notes/Curso Giovanni Dotti.md",
+    "00.Notes/Insights illimitable men.md",
     "00.Notes/Notas livro personality type manual.md",
+    "00.Notes/Curso Giovanni Dotti.md",
     "00.Notes/Insights TDHA.md",
     "01.Assets/Anexos/Pasted image 20261204171317.png",
     "01.Assets/Anexos/Pasted image 20261204171058.png",
