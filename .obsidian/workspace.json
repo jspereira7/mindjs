@@ -78,33 +78,8 @@
               "icon": "lucide-file",
               "title": "Insights illimitable men"
             }
-          },
-          {
-            "id": "343751eed6b33b08",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00.Notes/Produce more, consume less.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Produce more, consume less"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -339,11 +314,11 @@
       "obsidian-custom-frames:Open Notion": false
     }
   },
-  "active": "343751eed6b33b08",
+  "active": "2f1cb45f63fb08ff",
   "lastOpenFiles": [
-    "00.Notes/Produce more, consume less.md",
-    "00.Notes/Insights illimitable men.md",
     "00.Notes/Notas livro personality type manual.md",
+    "00.Notes/Insights illimitable men.md",
+    "00.Notes/Produce more, consume less.md",
     "00.Notes/Curso Giovanni Dotti.md",
     "00.Notes/Insights TDHA.md",
     "01.Assets/Anexos/Pasted image 20261204171317.png",
