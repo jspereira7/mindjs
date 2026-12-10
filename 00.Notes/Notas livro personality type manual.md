@@ -170,9 +170,10 @@ Ti + Ne
 ### O desenvolvimento da função secundaria
 
 - É quando eles percebem que suas ações influenciam o mundo externo. 
-
----------
-
-### ISTP Ti/Se
-
+- Esses tipos usam sua percepção extrovertida para controlar os outros, evitando que os outros os controlem
+	- Eles querem ficar em situações que já são confortaveis pra eles
+	- Esses tipos não seguem a corrente, e não fazem o que os outros fazem ou que está todo mundo fazendo
+- Quanto mais esses ITPs tentam se fechar para o mundo externo, mais passam a se preocupar com a reação das pessoas a eles.
+- Seja fiel ao seu jeito de pensar, mas reconheça que suas ações têm efeitos reais e imprevisíveis nas pessoas ao redor.
 - 
+---------
