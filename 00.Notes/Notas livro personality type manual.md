@@ -175,5 +175,5 @@ Ti + Ne
 	- Esses tipos não seguem a corrente, e não fazem o que os outros fazem ou que está todo mundo fazendo
 - Quanto mais esses ITPs tentam se fechar para o mundo externo, mais passam a se preocupar com a reação das pessoas a eles.
 - Seja fiel ao seu jeito de pensar, mas reconheça que suas ações têm efeitos reais e imprevisíveis nas pessoas ao redor.
-- 
+- Os ISTPS podem fazer de tudo, mas sempre está envolvido com algo que podem improvisar
 ---------
