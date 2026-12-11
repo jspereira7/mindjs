@@ -175,5 +175,23 @@ Ti + Ne
 	- Esses tipos não seguem a corrente, e não fazem o que os outros fazem ou que está todo mundo fazendo
 - Quanto mais esses ITPs tentam se fechar para o mundo externo, mais passam a se preocupar com a reação das pessoas a eles.
 - Seja fiel ao seu jeito de pensar, mas reconheça que suas ações têm efeitos reais e imprevisíveis nas pessoas ao redor.
-- Os ISTPS podem fazer de tudo, mas sempre está envolvido com algo que podem improvisar
+
+
+
+## ISTPs 
+
+- Os ISTPS podem fazer de tudo, mas sempre está envolvido com algo pratico e que podem improvisar
+- Os istps não são indiscriminados(não aceitam qualquer coisa), eles escolhem onde querem estar 
+- O ISTP não finge estar presente, só faz algo que não quer por quem respeita, e só confia em quem provou valor.
+
+### Caracteristicas
+- Vc confia mais no que viu acontecer, do que no que ouviu falar 
+- Mergulha fundo no que interresa, economiza energia no que não interresa
+- Quando surge um problema você é pratico, e quer resolver na prática
+- Você aprende mais com o erro e acerto do que com livro
+
+ISTP's precisam desenvolver sua função secundaria ao máximo, obtendo experiencia no mundo real sensorial, em diversas areas diferentes, dessa maneira eles conseguem usar sua função tercearia de forma brilhante.
+
+
+
 ---------
