@@ -176,8 +176,6 @@ Ti + Ne
 - Quanto mais esses ITPs tentam se fechar para o mundo externo, mais passam a se preocupar com a reação das pessoas a eles.
 - Seja fiel ao seu jeito de pensar, mas reconheça que suas ações têm efeitos reais e imprevisíveis nas pessoas ao redor.
 
-
-
 ## ISTPs 
 
 - Os ISTPS podem fazer de tudo, mas sempre está envolvido com algo pratico e que podem improvisar
@@ -192,6 +190,12 @@ Ti + Ne
 
 ISTP's precisam desenvolver sua função secundaria ao máximo, obtendo experiencia no mundo real sensorial, em diversas areas diferentes, dessa maneira eles conseguem usar sua função tercearia de forma brilhante.
 
-
-
 ---------
+
+## INTP 
+
+- Dependem do pensamento introvertido, uma forma de raciocinio que opera com base em informações perceptivas imediatas, eles rapidamente entendem como alguma coisa funciona. 
+- **Ti** = Raciocinar pra dentro, analisar a lógica das coisas na sua cabeça antes de falar ou agir. 
+- Os ISTPs precisam tocar e ver as coisas para entender. Os INTPs usam mais a imaginação e as ideias, então não precisam tanto de contato físico.
+- Esses dois tipos gostam de entender como as coisas se encaixam e se influenciam. Os INTPs preferem a teoria pura do que os ISTPs.
+- Os INTP querem entender o conceito teorico por trás das coisas, muito mais do que a aplicação prática de xyz conceito. 
