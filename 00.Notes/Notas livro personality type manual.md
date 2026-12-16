@@ -128,7 +128,7 @@ Nada de textão, o negócio é exemplo real, passo a passo e diagrama.
 
 ## Tipos ISTP & INTP 
 
-- O pensamento introvertido não pensa antes de agir, isso é coisa de Te, ele apenas tem o objetivo em mente, e vai ajustando as coisas até dar certo 
+- O pensamento introvertido não pensa antes de agir, isso é coisa de Te, ele apenas tem o objetivo em mente, e vai ajustando as coisas até dar certo. 
 - Ele vai reagindo aos obstáculos até atingir o objetivo
 - Para o pensamento introvertido, não queremos um manual de instruções passo a passo, queremos o diagrama final de como tudo irá ficar, para que partamos logo pra ação. 
 - O pensamento introvertido não parece muito intelectual, parece muito mais um instinto, mas ele é racional sim. 
@@ -199,3 +199,11 @@ ISTP's precisam desenvolver sua função secundaria ao máximo, obtendo experien
 - Os ISTPs precisam tocar e ver as coisas para entender. Os INTPs usam mais a imaginação e as ideias, então não precisam tanto de contato físico.
 - Esses dois tipos gostam de entender como as coisas se encaixam e se influenciam. Os INTPs preferem a teoria pura do que os ISTPs.
 - Os INTP querem entender o conceito teorico por trás das coisas, muito mais do que a aplicação prática de xyz conceito. 
+
+---------------
+
+## Tipos Fe Dominante 
+
+- O sentimento extrovertido é a organização das nossas relações com os outros, como por exemplo organizar uma lista de contatos, "Esse é meu amigo, esse é colega etc..." 
+- Essa função é sobre julgar racionamente nossos relacionamentos, como por exemplo, se um caixa de supermercado nos diz que sua casa foi inundada, julgamos que ele quer ser ouvido. 
+- Essa função é sobre julgar as obrigações sociais com as pessoas
