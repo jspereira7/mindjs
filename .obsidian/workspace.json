@@ -32,12 +32,12 @@
             }
           },
           {
-            "id": "1807791a45456bef",
+            "id": "e54ad66889954ee2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00.Notes/Livro — Era realmente eu ?.md",
+                "file": "00.Notes/Estudos Big Five com insights sobre mim.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Livro — Era realmente eu ?"
+              "title": "Estudos Big Five com insights sobre mim"
             }
           }
         ],
@@ -235,7 +235,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00.Notes/O unico conselho que você precisa saber sobre mulheres.md",
+                "file": "00.Notes/Estudos Big Five com insights sobre mim.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -268,8 +268,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -291,10 +290,11 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "1807791a45456bef",
+  "active": "e54ad66889954ee2",
   "lastOpenFiles": [
-    "00.Notes/Livro — Era realmente eu ?.md",
+    "00.Notes/Estudos Big Five com insights sobre mim.md",
     "00.Notes/Personal MBA - Anotações.md",
+    "00.Notes/Livro — Era realmente eu ?.md",
     "00.Notes/Mau-Investimento.md",
     "00.Notes/Notas livro personality type manual.md",
     "+Bases/Livros.base",
@@ -324,7 +324,6 @@
     "01.Assets/Anexos/Pasted image 20261129012031.png",
     "00.Notes/Motivação é para os fracos.md",
     "00.Notes/O unico conselho que você precisa saber sobre mulheres.md",
-    "+Daily Notes/2026-11-28 Saturday.md",
     "01.Assets/Anexos/Pasted image 20261110151854.png",
     "00.Notes/Modelos Mentais.base",
     "+MOCs",
