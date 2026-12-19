@@ -6,6 +6,9 @@
 - Os tipos (J) usam as funções de julgamento no mundo exterior
 	- ESTJ, ENTJ, ISTJ, INTJ usam o Te. 
 
+
+![[Notas livro personality type manual 2026-12-18 18.00.58.excalidraw]]
+
 ### Tipos P 
 - Nunca sentem que tem informação suficiente para decidir, e procura novas opções mesmo após decidir
 - resiste a estrutura, pode não começar um projeto até que a deadline os motive a executar 
@@ -207,3 +210,4 @@ ISTP's precisam desenvolver sua função secundaria ao máximo, obtendo experien
 - O sentimento extrovertido é a organização das nossas relações com os outros, como por exemplo organizar uma lista de contatos, "Esse é meu amigo, esse é colega etc..." 
 - Essa função é sobre julgar racionamente nossos relacionamentos, como por exemplo, se um caixa de supermercado nos diz que sua casa foi inundada, julgamos que ele quer ser ouvido. 
 - Essa função é sobre julgar as obrigações sociais com as pessoas
+
