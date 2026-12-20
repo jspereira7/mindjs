@@ -23,4 +23,13 @@ Bons livros de máximas:
 ## Parte 1: Hipergamia e mercado sexual 
 
 - Uma boa mulher não é aquela sem hipergamia, é aquela cuja hipergamia é satisfeita e cujo carater se mantem o mesmo quando não. 
-- 
+- A hipergamia é uma pressão. 
+
+### [[Máxima 1 — elas querem homens superiores a elas]]
+
+### [[Máximas 2 e 3 — Todas são hipergamicas, só mulheres são hipergamicas]]
+
+### [[Máxima 4 — Homens e mulheres tem baselines de atração]]
+
+### [[Máxima 6 — Opções = instabilidade]]
+
