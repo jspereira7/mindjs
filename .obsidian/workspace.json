@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00.Notes/Livro Rollo Tomassi — Máximas.md",
+                "file": "00.Notes/Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa..md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,11 +28,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Livro Rollo Tomassi — Máximas"
+              "title": "Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa."
             }
           },
           {
-            "id": "e08a5cd28d48bb27",
+            "id": "39904baedc5253ee",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -41,7 +41,8 @@
               "title": "New tab"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -220,7 +221,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00.Notes/Livro Rollo Tomassi — Máximas.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -275,8 +275,9 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "d5aa8a524d96a0f8",
+  "active": "39904baedc5253ee",
   "lastOpenFiles": [
+    "00.Notes/Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa..md",
     "00.Notes/Livro Rollo Tomassi — Máximas.md",
     "00.Notes/Máxima 6 — Opções = instabilidade.md",
     "00.Notes/Máxima 4 — Homens e mulheres tem baselines de atração.md",
@@ -306,7 +307,6 @@
     "01.Assets/Anexos/Pasted image 20261204171317.png",
     "01.Assets/Anexos/Pasted image 20261204171058.png",
     "01.Assets/Anexos/Pasted image 20261204170857.png",
-    "+Daily Notes/2026-12-04 Friday.md",
     "01.Assets/Anexos/Pasted image 20261129012711.png",
     "01.Assets/Anexos/Pasted image 20261129012031.png",
     "01.Assets/Anexos/Pasted image 20261110151854.png",

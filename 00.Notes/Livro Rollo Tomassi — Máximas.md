@@ -33,3 +33,18 @@ Bons livros de máximas:
 
 ### [[Máxima 6 — Opções = instabilidade]]
 
+# Parte 2: Atração feminina 
+
+Máximas que me trouxeram curiosidade para ler: 
+- Máxima 15: as mulheres não podem se apaixonar até que sintam ciumes do homem
+- Máxima 18: O que excita a mulher sexualmente é justamente comportamentos contrarios ao que ela deseja de um homem a longo prazo
+- Máxima 22: As mulheres sentem atração por demonstrações masculinas de poder
+
+# Parte 3: Frame, mentalidade e o alfa. 
+
+Tudo se resume a manter o frame e não o ceder por sexo, paz ou pela aprovação temporaria de uma mulher.
+
+Leita com calma essa parte, ela é a mais importante do livro. 
+
+## [[Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa. ]]
+
