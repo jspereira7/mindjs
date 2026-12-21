@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00.Notes/Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa..md",
+                "file": "00.Notes/Livro Rollo Tomassi — Máximas.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,21 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa."
-            }
-          },
-          {
-            "id": "39904baedc5253ee",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Livro Rollo Tomassi — Máximas"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -114,8 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.59326171875,
-    "collapsed": true
+    "width": 298.59326171875
   },
   "right": {
     "id": "b9a84feb070b7918",
@@ -221,6 +209,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "00.Notes/Livro Rollo Tomassi — Máximas.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -275,11 +264,12 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "39904baedc5253ee",
+  "active": "d5aa8a524d96a0f8",
   "lastOpenFiles": [
-    "00.Notes/Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa..md",
-    "00.Notes/Livro Rollo Tomassi — Máximas.md",
     "00.Notes/Máxima 6 — Opções = instabilidade.md",
+    "00.Notes/Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa..md",
+    "00.Notes/Insight Ai.md",
+    "00.Notes/Livro Rollo Tomassi — Máximas.md",
     "00.Notes/Máxima 4 — Homens e mulheres tem baselines de atração.md",
     "00.Notes/Máximas 2 e 3 — Todas são hipergamicas, só mulheres são hipergamicas.md",
     "00.Notes/Máxima 1 — elas querem homens superiores a elas.md",
@@ -303,7 +293,6 @@
     "00.Notes/Conselhos práticos ISTP.md",
     "00.Notes/AV Typing.md",
     "00.Notes/Livro Building value.md",
-    "00.Notes/Coisas que eu tenho que sempre ter em mente.md",
     "01.Assets/Anexos/Pasted image 20261204171317.png",
     "01.Assets/Anexos/Pasted image 20261204171058.png",
     "01.Assets/Anexos/Pasted image 20261204170857.png",
