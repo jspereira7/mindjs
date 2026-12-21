@@ -40,11 +40,16 @@ Máximas que me trouxeram curiosidade para ler:
 - Máxima 18: O que excita a mulher sexualmente é justamente comportamentos contrarios ao que ela deseja de um homem a longo prazo
 - Máxima 22: As mulheres sentem atração por demonstrações masculinas de poder
 
+-------------------------
 # Parte 3: Frame, mentalidade e o alfa. 
 
 Tudo se resume a manter o frame e não o ceder por sexo, paz ou pela aprovação temporaria de uma mulher.
 
 Leita com calma essa parte, ela é a mais importante do livro. 
 
-## [[Máxima 34 - Alfa deve ser sua caracteristica principal, não existe beta com com toque alfa. ]]
+## [[Máxima 34 - Seja primariamente alfa]]
+
+## [[Máxima 41 - seja o perseguido, não perseguidor]]
+
+## [[Máxima 42 - Seletividade masculina e abundancia feminina]]
 
