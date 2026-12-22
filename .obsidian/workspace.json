@@ -45,8 +45,33 @@
               "icon": "lucide-table",
               "title": "Livros"
             }
+          },
+          {
+            "id": "4adba9e01fb188ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00.Notes/Máxima 32 - Nada de interresante aconteceria na vida de uma mulher se ela n tivesse um homem para fazer isso acontecer.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Máxima 32 - Nada de interresante aconteceria na vida de uma mulher se ela n tivesse um homem para fazer isso acontecer"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -118,7 +143,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 298.59326171875
+    "width": 298.59326171875,
+    "collapsed": true
   },
   "right": {
     "id": "b9a84feb070b7918",
@@ -224,7 +250,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00.Notes/Livro Rollo Tomassi — Máximas.md",
+                "file": "+Bases/Livros.base",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -279,10 +305,11 @@
       "periodic-notes:Open today": false
     }
   },
-  "active": "d5aa8a524d96a0f8",
+  "active": "85885b86afdd8784",
   "lastOpenFiles": [
-    "+Bases/Livros.base",
     "00.Notes/Livro Rollo Tomassi — Máximas.md",
+    "+Bases/Livros.base",
+    "00.Notes/Máxima 32 - Nada de interresante aconteceria na vida de uma mulher se ela n tivesse um homem para fazer isso acontecer.md",
     "00.Notes/Máxima 92 - a natureza te deu um genero, aja de acordo.md",
     "00.Notes/Máxima 42 - Seletividade masculina e abundancia feminina.md",
     "00.Notes/Máxima 55 - o que te faz transar é ter um \"caso\".md",
@@ -306,7 +333,6 @@
     "00.Notes/Insights TDHA.md",
     "00.Notes/Mau-Investimento.md",
     "00.Notes/Hábitos.md",
-    "00.Notes/A técnica dos 5 \"Comos\".md",
     "01.Assets/Anexos/Pasted image 20261204171317.png",
     "01.Assets/Anexos/Pasted image 20261204171058.png",
     "01.Assets/Anexos/Pasted image 20261204170857.png",

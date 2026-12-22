@@ -1,12 +1,16 @@
 {
   "recentFiles": [
     {
+      "basename": "Livros",
+      "path": "+Bases/Livros.base"
+    },
+    {
       "basename": "Livro Rollo Tomassi — Máximas",
       "path": "00.Notes/Livro Rollo Tomassi — Máximas.md"
     },
     {
-      "basename": "Livros",
-      "path": "+Bases/Livros.base"
+      "basename": "Máxima 32 - Nada de interresante aconteceria na vida de uma mulher se ela n tivesse um homem para fazer isso acontecer",
+      "path": "00.Notes/Máxima 32 - Nada de interresante aconteceria na vida de uma mulher se ela n tivesse um homem para fazer isso acontecer.md"
     },
     {
       "basename": "Máxima 92 - a natureza te deu um genero, aja de acordo",
@@ -195,10 +199,6 @@
     {
       "basename": "MOC - Negócios, Marketing e Finanças",
       "path": "+MOCs/MOC - Negócios, Marketing e Finanças.md"
-    },
-    {
-      "basename": "MOC - IA e Tecnologia",
-      "path": "+MOCs/MOC - IA e Tecnologia.md"
     }
   ],
   "omittedPaths": [
