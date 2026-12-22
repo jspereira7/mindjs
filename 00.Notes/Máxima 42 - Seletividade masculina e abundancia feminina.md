@@ -9,6 +9,9 @@ Aja de acordo com essas crenças, mesmo antes delas se tornarem realidade
 
 ## O conceito por trás 
 
+A mulher percebe se o homem tem uma mentalidade de escassez ou não, isso se transparece atraves de seu comportamento. (Máxima 30)
+
+
 
 ## Observações 
 

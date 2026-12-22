@@ -53,3 +53,13 @@ Leita com calma essa parte, ela é a mais importante do livro.
 
 ## [[Máxima 42 - Seletividade masculina e abundancia feminina]]
 
+
+# Game na prática 
+
+## [[Máxima 55 - o que te faz transar é ter um "caso"]]
+
+# Masculinidade 
+
+## [[Máxima 92 - a natureza te deu um genero, aja de acordo]]
+
+
