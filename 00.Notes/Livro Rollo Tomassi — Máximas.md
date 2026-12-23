@@ -42,6 +42,8 @@ Máximas que me trouxeram curiosidade para ler:
 
 ## [[Máxima 32 - Nada de interresante aconteceria na vida de uma mulher se ela n tivesse um homem para fazer isso acontecer]]
 
+## [[Máxima 23 - Ela precisa de um babaca]]
+
 
 
 -------------------------
